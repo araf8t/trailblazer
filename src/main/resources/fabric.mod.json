@@ -6,5 +6,5 @@
   "description": "Client-side path builder. Needs operator on the server.",
   "environment": "client",
   "entrypoints": { "client": ["tb.Trailblazer"] },
-  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
 }
