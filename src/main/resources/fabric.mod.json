@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "trailblazer",
+  "version": "1.0.0",
+  "name": "Trailblazer",
+  "description": "Client-side path builder. Needs operator on the server.",
+  "environment": "client",
+  "entrypoints": { "client": ["tb.Trailblazer"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
